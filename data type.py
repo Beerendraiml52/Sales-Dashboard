@@ -1,0 +1,8 @@
+#name=(input("enter you name here:"))
+#(name)
+#age=int(input("enter your agehere:"))
+#(age)
+length=float(input("enter the length of the rectangle:"))
+print(length )
+exp1=eval(input("enter any eqution here:"))
+print(exp1)
